@@ -4,6 +4,8 @@ Geospatial engineer and AI training and evaluation specialist, based in Nairobi,
 
 I hold a bachelor's degree in geospatial engineering from the Technical University of Kenya. I have worked in land surveying, GIS and remote sensing since 2015, including five years as a freelance consultant, and in AI training since 2022, where I annotate data, evaluate model responses and design rubric-graded tasks that test where leading models go wrong. Before that, I tutored mathematics, physics and chemistry for five years.
 
+![Remote sensing](https://img.shields.io/badge/Remote_sensing-2b6cb0?style=flat-square) ![Land cover classification](https://img.shields.io/badge/Land_cover_classification-2b6cb0?style=flat-square) ![Change detection](https://img.shields.io/badge/Change_detection-2b6cb0?style=flat-square) ![Accuracy assessment](https://img.shields.io/badge/Accuracy_assessment-2b6cb0?style=flat-square) ![Hydrological modelling](https://img.shields.io/badge/Hydrological_modelling-2b6cb0?style=flat-square) ![Multi-criteria analysis](https://img.shields.io/badge/Multi--criteria_analysis-2b6cb0?style=flat-square) ![Web mapping](https://img.shields.io/badge/Web_mapping-2b6cb0?style=flat-square) ![Model evaluation](https://img.shields.io/badge/Model_evaluation-2b6cb0?style=flat-square) ![Rubric design](https://img.shields.io/badge/Rubric_design-2b6cb0?style=flat-square) ![Python](https://img.shields.io/badge/Python-2b6cb0?style=flat-square)
+
 ## Projects
 
 The projects below are portfolio work built on simulated data, so they can be shared publicly without client or project material. Each one runs from a single command, has tests, and explains its method in the README.
